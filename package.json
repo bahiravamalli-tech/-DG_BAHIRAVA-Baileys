@@ -2,7 +2,7 @@
   "name": "@DG_BAHIRAVA/baileys",
   "type": "module",
   "version": "2.0.1",
-  "description": "WaBail — PouCode fork of Baileys: WhatsApp Web WebSocket library with merged extra socket layers (privacy, interop, GraphQL, message builder), sticker packs and SQLite auth state",
+  "description": "WaBail — bahiravamalli-tech/-DG_BAHIRAVA-Baileys fork of Baileys: WhatsApp Web WebSocket library with merged extra socket layers (privacy, interop, GraphQL, message builder), sticker packs and SQLite auth state",
   "keywords": [
     "poucode",
     "baileys",
@@ -14,13 +14,13 @@
     "wabail",
     "whatsapp-bot"
   ],
-  "homepage": "https://github.com/NazCodexID/NxBaileys",
+  "homepage": "https://github.com/bahiravamalli-tech/-DG_BAHIRAVA-Baileys",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/NazCodexID/NxBaileys.git"
+    "url": "git+https://github.com/bahiravamalli-tech/-DG_BAHIRAVA-Baileys.git"
   },
   "license": "MIT",
-  "author": "PouCode",
+  "author": "DG_BAHIRAVA",
   "main": "lib/index.js",
   "files": [
     "lib/**/*",
@@ -150,7 +150,7 @@
     "node": ">=20.0.0"
   },
   "bugs": {
-    "url": "https://github.com/NazCodexID/NxBaileys/issues"
+    "url": "http://github.com/bahiravamalli-tech/-DG_BAHIRAVA-Baileys"
   },
   "contributors": [
     "WhiskeySockets (original Baileys authors)"
