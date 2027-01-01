@@ -1,15 +1,15 @@
-# <div align='center'>PouCode</div>
+# <div align='center'>@DG_BAHIRAVA</div>
 
 <p align="center">
 
-  <img src="https://files.catbox.moe/i497x5.jpg" width="180" alt="Pou"/>
+  <img src="https://files.catbox.moe/i497x5.jpg" width="180" alt="@DG_BAHIRAVA"/>
 
 </p>
 
 <div align='center'>
 
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-[![GitHub](https://img.shields.io/badge/source-GitHub-black.svg)](https://github.com/pou-code/Baileys)
+[![GitHub](https://img.shields.io/badge/source-GitHub-black.svg)](https://github.com/@DG_BAHIRAVA-Baileys)
 [![Node](https://img.shields.io/badge/node-%3E%3D20-brightgreen.svg)](package.json)
 
 A WebSockets library for interacting with WhatsApp Web, maintained under the **PouCode** brand.
@@ -25,18 +25,18 @@ Requires **Node.js 20+** (this package is ESM-only; see [Import](#import)).
 
 From the npm registry (once published):
 ```bash
-npm install @poucode/baileys
+npm install @DG_BAHIRAVA/baileys
 ```
 
 Directly from GitHub:
 ```bash
-npm install github:pou-code/Baileys
+npm install github:@DG_BAHIRAVA/Baileys
 ```
 
 Or add it to your `package.json` manually:
 ```json
 "dependencies": {
-  "@poucode/baileys": "latest"
+  "@DG_BAHIRAVA/baileys": "latest"
 }
 ```
 
